@@ -21,7 +21,7 @@ st.divider()
 
 #แสดงประเภทตั๋ว
 st.subheader("ประเภทตั๋ว")
-col1, col2, col3 = st.coloums(3)
+col1, col2, col3 = st.columns(3)
 with col1:
   st.info("Standard")
   st.write("100 บาท")
@@ -68,7 +68,7 @@ if st.button("ยืนยันคำสั่งซื้อ"):
     st.subheader("สรุปคำสั่งซื้อ")
     st.write("ชื่อผู้ซื้อ",name)
     st.write("ประเภทตั๋ว",ticket)
-    st.write("จำนวน",quamtity,"ใบ")
+    st.write("จำนวน",quantity,"ใบ")
     st.write("ราคาต่อตั๋ว:",price,"บาท")
 
     st.success(f"ยอดชำระ{total:,}บาท")
